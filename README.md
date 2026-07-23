@@ -25,7 +25,7 @@ Meshy İndirici, Meshy.ai üzerinde ürettiğin 3D modelleri yerel arşivine dah
 
    ```bash
    git clone <repo-url>
-   cd meshy-arsivci
+   cd meshy-indirici
    ```
 
 2. Chrome'da eklentiler sayfasını aç.
@@ -44,7 +44,7 @@ Meshy İndirici, Meshy.ai üzerinde ürettiğin 3D modelleri yerel arşivine dah
 
 1. [Meshy.ai](https://meshy.ai) hesabına giriş yap.
 2. Meshy.ai sekmesinin tamamen yüklenmesini bekle.
-3. Tarayıcı araç çubuğundan **Meshy Arşivci** eklentisini aç.
+3. Tarayıcı araç çubuğundan **Meshy İndirici** eklentisini aç.
 4. **Modelleri Getir** düğmesine tıkla.
 5. Listelenen modellerden istediğini indir:
    - **GLB İndir** ile modeli indir.
