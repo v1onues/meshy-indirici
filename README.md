@@ -24,7 +24,7 @@ Meshy İndirici, Meshy.ai üzerinde ürettiğin 3D modelleri yerel arşivine dah
 1. Bu projeyi bilgisayarına indir veya klonla.
 
    ```bash
-   git clone <repo-url>
+   git clone https://github.com/v1onues/meshy-indirici
    cd meshy-indirici
    ```
 
