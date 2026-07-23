@@ -1,0 +1,49 @@
+{
+  "manifest_version": 3,
+  "name": "Meshy İndirici",
+  "version": "1.0",
+  "description": "Meshy.ai modellerini ve dokularını tek tıkla indiren Türkçe Chrome eklentisi",
+  "permissions": [
+    "storage",
+    "webRequest",
+    "tabs",
+    "downloads"
+  ],
+  "host_permissions": [
+    "https://api.meshy.ai/*",
+    "https://meshy.ai/*",
+    "https://www.meshy.ai/*",
+    "https://assets.meshy.ai/*",
+    "https://api.koleth.net.tr/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://meshy.ai/*",
+        "https://www.meshy.ai/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_start"
+    },
+    {
+      "matches": [
+        "https://meshy.ai/*",
+        "https://www.meshy.ai/*"
+      ],
+      "js": [
+        "main_world.js"
+      ],
+      "run_at": "document_start",
+      "world": "MAIN"
+    }
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Meshy İndirici"
+  }
+}

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <div class="header-content">
+        <div class="logo">⬢</div>
+        <div class="header-text">
+          <h1 class="title">Meshy İndirici</h1>
+          <p class="subtitle">GLB ve doku kasası</p>
+        </div>
+        <div class="version-pill">v1.0</div>
+      </div>
+    </div>
+
+    <div class="status-box" id="status">
+      <span class="status-icon">⚡</span>
+      <span class="status-text">Modellerini almaya hazır</span>
+    </div>
+
+    <button id="loadTasks" class="btn-primary">
+      <span class="btn-icon">📥</span>
+      <span class="btn-text">Modelleri Getir</span>
+    </button>
+
+    <div class="tasks-container" id="tasksContainer">
+      <div class="tasks-list" id="tasksList"></div>
+    </div>
+
+    <div class="footer">
+      <p class="footer-text">Otomatik token algılama için <strong>meshy.ai</strong> oturumunu açık tut</p>
+    </div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
