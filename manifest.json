@@ -5,6 +5,7 @@
   "description": "Meshy.ai modellerini ve dokularını tek tıkla indiren Türkçe Chrome eklentisi",
   "permissions": [
     "storage",
+    "cookies",
     "webRequest",
     "tabs",
     "downloads"
