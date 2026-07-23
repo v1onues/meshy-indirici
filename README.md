@@ -14,6 +14,11 @@ Meshy İndirici, Meshy.ai üzerinde ürettiğin 3D modelleri yerel arşivine dah
 - **Model bilgileri**: Önizleme görseli, tarih, model durumu, yüz ve tepe noktası sayıları gibi bilgileri gösterir.
 - **Yerel çalışma**: Modeller ve token bilgisi harici bir sunucuya gönderilmez.
 
+## Görseller
+
+<img src="https://i.ibb.co/HLkSqhYS/image.png" alt="image" border="0"><br />
+<img src="https://i.ibb.co/CKLyw3YH/image.png" alt="image" border="0"><br />
+
 ## Kurulum
 
 1. Bu projeyi bilgisayarına indir veya klonla.
